@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopX - Order Successful</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="success-container">
+
+    <div class="success-icon">✓</div>
+
+    <h1>Order Placed Successfully!</h1>
+
+    <p>Thank you for shopping with ShopX.</p>
+
+    <p>Your order has been received.</p>
+
+    <div class="success-card">
+        <h2>Order Summary</h2>
+        <p id="order-total">Total Amount: ₹0</p>
+        <p>Status: Order Received</p>
+    </div>
+
+    <a href="index.html" class="home-btn">
+        Continue Shopping
+    </a>
+
+</div>
+
+<script>
+    let total = localStorage.getItem("shopx-total") || 0;
+    document.getElementById("order-total").innerText =
+        "Total Amount: ₹" + total;
+</script>
+
+</body>
+</html>
